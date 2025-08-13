@@ -1,0 +1,24 @@
+<p>Angular pipes-Playground in action.</p>
+
+<!--Date pipes-->
+<p>Today date is : {{todayDate | date:'fullDate'}}</p>
+
+<!--Currency Pipe-->
+<p>Price: {{productPrice | currency : 'USD': 'symbol': '1.2-2'}}</p>
+
+<!--Uppercase & Lowercase-->
+<p>{{welcomeMessage | uppercase }}</p>
+<p>{{welcomeMessage | lowercase }}</p>
+
+<!--Decimal Pipe-->
+<p>Rating : {{productRatings | number: '1.2-2'}}</p>
+
+<!--Percent Pipe-->
+<p>Discount : {{discount | percent }}</p>
+
+<!--Slice Pipe-->
+<p>First 4 letters of the product name {{productName | slice: 0:4}}</p>
+
+<hr>
+<p><Strong>Pure Pipes : Only run when input changes</Strong></p>
+<p><Strong>Impure Pipes : Run on every change detection cycle</Strong></p>
